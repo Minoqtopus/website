@@ -89,9 +89,9 @@ export const caseStudies: CaseStudy[] = [
     domain: "FemTech / Health / Web Platform",
     category: "Healthcare",
     thumbnail: "/case-studies/optimized/wildai-thumbnail-4x3.jpg",
-    tagline: "Hormone-aware AI for women athletes, acquired by Zepp Health (NYSE: ZEPP).",
+    tagline: "Hormone-aware AI for women athletes, now part of Zepp Health (NYSE: ZEPP).",
     overview:
-      "Wild.AI helps women athletes train, eat, and recover around their hormonal cycle. Alongside the mobile app, the product has a web platform for coaches and athletes. Wild.AI was later acquired by Zepp Health.",
+      "Wild.AI helps women athletes train, eat, and recover around their hormonal cycle. Alongside the mobile app, the product has a web platform for coaches and athletes. Wild.AI is now part of Zepp Health.",
     challenge:
       "Hormonal cycle data is complex and sensitive. Coaches and athletes needed it turned into reports and dashboards they could read and act on.",
     contribution:
@@ -100,11 +100,11 @@ export const caseStudies: CaseStudy[] = [
       "Used Redux as the single place for application state, so sensitive health data is handled the same way across the coach and athlete dashboards.",
     stack: ["Next.js", "React", "Redux", "Node.js", "Strapi", "Stripe"],
     result:
-      "The coach and athlete platform launched and ran in production. Wild.AI was later acquired by Zepp Health, a NYSE-listed wearable company.",
+      "The coach and athlete platform launched and ran in production. Wild.AI is now part of Zepp Health, a NYSE-listed wearable company.",
     featured: true,
     metrics: [
-      { label: "Outcome", value: "Acquired" },
-      { label: "Acquirer", value: "NYSE: ZEPP" },
+      { label: "Now part of", value: "Zepp Health" },
+      { label: "Listed", value: "NYSE: ZEPP" },
     ],
   },
   {
@@ -326,10 +326,10 @@ export const caseStudies: CaseStudy[] = [
     challenge:
       "Providers need the patient's context before the appointment starts, and patient data has to stay inside a HIPAA-aligned design the whole way.",
     contribution:
-      "The assistant, a RAG pipeline over each clinic's knowledge base, structured visit summaries that sync to the clinic's EHR, and access by QR code or iPad kiosk, with secure data handling.",
+      "The assistant, a RAG pipeline over each clinic's knowledge base, and access by QR code or iPad kiosk, with secure data handling.",
     stack: ["Next.js", "TypeScript", "Supabase", "RAG pipeline", "Google Places API"],
     result:
-      "Providers get a structured summary of each patient before the visit.",
+      "Patients get answers from the clinic's own material at any hour, by QR code or at an iPad kiosk in the clinic.",
     metrics: [
       { label: "Access", value: "QR + kiosk" },
       { label: "Design", value: "HIPAA-aligned" },
