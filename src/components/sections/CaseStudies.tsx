@@ -20,7 +20,7 @@ export default function CaseStudies() {
               label="Selected Work"
               title="Results that"
               highlight="speak."
-              description="Real products we've engineered, from FemTech platforms acquired by NYSE companies to institutional ESG intelligence."
+              description="Real products we've engineered, from a FemTech platform now part of a NYSE-listed company to institutional ESG intelligence."
               align="left"
               className="mb-0"
             />
