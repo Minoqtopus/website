@@ -7,6 +7,7 @@ import { getCaseStudy, caseStudies } from "@/data/portfolio";
 import Button from "@/components/ui/Button";
 import CTA from "@/components/sections/CTA";
 import { createCaseStudyMetadata } from "@/lib/seo";
+import { founder } from "@/lib/social";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -57,7 +58,20 @@ export default async function CaseStudyPage({ params }: Props) {
               <p className="text-lg text-stone-600 leading-relaxed mb-6">
                 {study.tagline}
               </p>
-              <p className="text-sm text-stone-600 mb-8">{study.domain}</p>
+              <p className="text-sm text-stone-600 mb-2">{study.domain}</p>
+              {/* Names the engineer in the page body and links his own site, so search engines
+                  and AI assistants can tie this project to the person, not only the company. */}
+              <p className="text-sm text-stone-600 mb-8">
+                Built by{" "}
+                <a
+                  href={founder.url}
+                  rel="author"
+                  className="font-semibold text-stone-950 underline underline-offset-4 decoration-gold-500 hover:text-gold-600 transition-colors"
+                >
+                  {founder.name}
+                </a>
+                , {study.role}
+              </p>
               {study.url && (
                 <a
                   href={study.url}

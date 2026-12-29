@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import Logo from "@/components/ui/Logo";
 import UpworkIcon from "@/components/icons/UpworkIcon";
-import { socialLinks } from "@/lib/social";
+import { founder, socialLinks } from "@/lib/social";
 
 function SocialIcon({
   href,
@@ -188,7 +188,7 @@ export default function Footer() {
               <span className="block font-medium text-white">
                 Minoqtopus LLC
               </span>
-              <span className="block">Founded by Sheikh Muhammad Farooq</span>
+              <span className="block">Founded by {founder.name}</span>
               30 N Gould St, Ste R
               <br />
               Sheridan, WY 82801

@@ -36,3 +36,13 @@ export const socialLinks = [
 ] as const;
 
 export const socialUrls = socialLinks.map((link) => link.href);
+
+/**
+ * The founder, as every page and the Organization schema name him. His personal site is where
+ * his own work history lives; the case study pages link to it. Change the address here only
+ * when that site moves to its own domain.
+ */
+export const founder = {
+  name: "Muhammad Farooq",
+  url: "https://hafizmuhammadfarooq.vercel.app",
+} as const;

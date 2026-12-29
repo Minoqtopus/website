@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { founder } from "@/lib/social";
 
 const CANONICAL_SITE_URL = "https://minoqtopus.com";
 
@@ -128,8 +129,7 @@ export const homeMetadata = createPageMetadata({
 
 export const aboutMetadata = createPageMetadata({
   title: "About Minoqtopus LLC | Custom Software Company",
-  description:
-    "Minoqtopus LLC is a software company registered in Wyoming, USA, founded by Sheikh Muhammad Farooq. We build web, mobile, SaaS and AI products for startups and growing businesses.",
+  description: `Minoqtopus LLC is a software company registered in Wyoming, USA, founded by ${founder.name}. We build web, mobile, SaaS and AI products for startups and growing businesses.`,
   path: "/about",
 });
 

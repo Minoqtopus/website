@@ -1,6 +1,6 @@
 import { caseStudies } from "@/data/portfolio";
 import { SITE_NAME, SITE_URL } from "@/lib/seo";
-import { socialUrls } from "@/lib/social";
+import { founder, socialUrls } from "@/lib/social";
 
 const organizationSchema = {
   "@context": "https://schema.org",
@@ -34,8 +34,9 @@ const organizationSchema = {
   foundingDate: "2024",
   founder: {
     "@type": "Person",
-    name: "Sheikh Muhammad Farooq",
+    name: founder.name,
     jobTitle: "Founder",
+    url: founder.url,
   },
   identifier: {
     "@type": "PropertyValue",

@@ -3,6 +3,7 @@ import PageHeader from "@/components/ui/PageHeader";
 import CTA from "@/components/sections/CTA";
 import { projectsDelivered } from "@/data/portfolio";
 import { aboutMetadata } from "@/lib/seo";
+import { founder } from "@/lib/social";
 
 export const metadata = aboutMetadata;
 
@@ -89,7 +90,7 @@ export default function About() {
               <p className="text-stone-600 leading-relaxed mt-6 pt-6 border-t border-stone-200">
                 Minoqtopus was founded by{" "}
                 <strong className="text-stone-950 font-semibold">
-                  Sheikh Muhammad Farooq
+                  {founder.name}
                 </strong>
                 , who leads the company as Founder. The business is incorporated
                 in the United States as{" "}
